@@ -1,0 +1,6 @@
+Isolation Forest {'detectadas': '4/4', 'antes_2h': 0, 'retraso_h': [1.0, 0.1, 0.1, 3.0], 'falsas_sem': 5.9}
+LOF (k=20) {'detectadas': '3/4', 'antes_2h': 0, 'retraso_h': [None, 0.0, 0.1, 0.8], 'falsas_sem': 13.6}
+One-Class SVM (nu=0.01) {'detectadas': '3/4', 'antes_2h': 1, 'retraso_h': [None, -0.0, 0.1, -6.0], 'falsas_sem': 9.7}
+Autoencoder liviano {'detectadas': '3/4', 'antes_2h': 1, 'retraso_h': [None, -0.0, 0.1, -5.9], 'falsas_sem': 7.8}
+Supervisado (gradient boosting)* {'detectadas': '2/3', 'antes_2h': 0, 'retraso_h': [0.3, 0.2, None], 'falsas_sem': 0.1}
+Supervisado + Isolation Forest* {'detectadas': '2/3', 'antes_2h': 0, 'retraso_h': [0.2, 0.2, None], 'falsas_sem': 0.5}

@@ -1,0 +1,4 @@
+NUMEROS {'duty_mediana_normal_%': np.float64(45.9), 'duty_mediana_fuga_%': np.float64(100.0), 'min_100%_normal_entrenamiento_%': np.float64(3.4), 'min_100%_normal_prueba_%': np.float64(5.8), 'min_100%_fuga_%': np.float64(95.4), 'umbral_regla': np.float64(1.0)}
+REGLA {'detectadas': 0, 'anticipadas_2h': 0, 'adelanto_h': [None, None, None, None], 'falsas_semana': 0.0}
+REGLA_CON_ERROR {'detectadas': 3, 'anticipadas_2h': 0, 'adelanto_h': [-1.2, -0.7, -0.7, None], 'falsas_semana': 1.0}
+ISOLATION_FOREST {'detectadas': 4, 'anticipadas_2h': 0, 'adelanto_h': [-1.0, -0.1, -0.1, -3.0], 'falsas_semana': 5.9}
